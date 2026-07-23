@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.header {
+  background-color: #4f46e6;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__title {
+  color: #fff;
+}
+
+.header__theme-btn {
+  background-color: #62cd80;
+  color: #222;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  letter-spacing: 1.3px;
+}
+.header__theme-btn:hover {
+  box-shadow: 0px 6px 13px rgba(0, 0, 0, 0.5);
+  transform: scale(1.03);
+}
+
+.dashboard {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.dashboard__card {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px dashed black;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+.dashboard__card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transform: translateY(-5px);
+}
+
+.dashboard__card h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #222;
+}
+.dashboard__card p {
+  font-size: 18px;
+  font-weight: 500;
+  color: rgba(57, 54, 54, 0.6470588235);
+}
+
+.transaction-form-section {
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3) inset;
+  padding: 30px;
+  margin-top: 30px;
+  transition: all 0.3s ease;
+}
+.transaction-form-section:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2) inset;
+}
+.transaction-form-section h2 {
+  margin-bottom: 10px;
+  font-size: 1.7rem;
+  color: rgba(52, 48, 48, 0.8078431373);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.form-group input:focus,
+.form-group select:focus {
+  box-shadow: rgba(23, 132, 134, 0.8);
+}
+
+.transaction-form button {
+  background-color: #62cd80;
+  font-size: 16px;
+  letter-spacing: 1.2px;
+  color: #222;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.transaction-form button:hover {
+  background-color: rgba(23, 132, 134, 0.8);
+  transform: translateY(-3px);
+}
+.transaction-form button:active {
+  transform: translateY(3px);
+}
+
+.transactions {
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+}
+
+.transactions__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.transactions__header .transactions__search {
+  padding: 10px 20px;
+  border-radius: 8px;
+  outline: none;
+  border: none;
+  width: 100%;
+  max-width: 300px;
+  transition: all 0.3s ease;
+}
+.transactions__header .transactions__search:focus {
+  box-shadow: 0 2px 20px rgba(23, 132, 134, 0.8);
+}
+
+.transactions__filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.transactions__filters button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background-color: #62cd80;
+  letter-spacing: 1.3px;
+  font-size: 1.2rem;
+  outline: none;
+  border: none;
+  transition: all 0.3s ease;
+}
+.transactions__filters button:hover {
+  transform: translateY(-3px);
+}
+
+.transactions__filters button[data-filter=income] {
+  background: #62cd80;
+}
+.transactions__filters button[data-filter=expense] {
+  background: rgb(252, 102, 102);
+}
+.transactions__filters button[data-filter=all] {
+  background: rgb(198, 194, 194);
+}
+
+.transaction-card {
+  padding: 20px;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.transaction-card .transaction-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.transaction-card .transaction-card__amount {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: gray;
+}
+.transaction-card .transaction-card__delete {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: rgb(252, 102, 102);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.transaction-card .transaction-card__delete:hover {
+  transform: translateY(-3px);
+}
+
+/*# sourceMappingURL=style.css.map */

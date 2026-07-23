@@ -1,0 +1,7 @@
+@use "variables" as vars;
+
+@mixin card {
+  background-color: vars.$background-color;
+  border-radius: vars.$border-radius;
+  box-shadow: vars.$box-shadow;
+}

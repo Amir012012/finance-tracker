@@ -1,0 +1,58 @@
+@use "../variables" as vars;
+@use "../mixins";
+
+.transactions {
+  margin-top: 50px;
+  padding: 20px;
+  @include mixins.card;
+}
+.transactions__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  .transactions__search {
+    padding: 10px 20px;
+    border-radius: vars.$border-radius;
+    outline: none;
+    border: none;
+    width: 100%;
+    max-width: 300px;
+    transition: vars.$transition;
+    &:focus {
+      box-shadow: 0 2px 20px vars.$focus-color;
+    }
+  }
+}
+
+.transactions__filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  button {
+    padding: 8px 14px;
+    border-radius: vars.$border-radius;
+    background-color: vars.$button-color;
+    letter-spacing: 1.3px;
+    font-size: 1.2rem;
+    outline: none;
+    border: none;
+    transition: vars.$transition;
+    &:hover {
+      transform: translateY(-3px);
+    }
+  }
+}
+.transactions__filters {
+  button[data-filter="income"] {
+    background: vars.$income-color;
+  }
+  button[data-filter="expense"] {
+    background:vars.$expense-color;
+  }
+  button[data-filter="all"] {
+    background: vars.$neutral-color;
+  }
+}

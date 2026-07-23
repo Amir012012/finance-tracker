@@ -1,0 +1,33 @@
+@use "../variables" as vars;
+
+.dashboard {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.dashboard__card {
+  background-color: vars.$background-color;
+  padding: 20px;
+  border-radius: vars.$border-radius;
+  border: 1px dashed black;
+  box-shadow: vars.$box-shadow;
+  transition: vars.$transition;
+  &:hover {
+    box-shadow: vars.$box-shadow-hover;
+    transform: translateY(-5px);
+  }
+}
+
+.dashboard__card {
+  h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: vars.$text-color;
+  }
+  p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #393636a5;
+  }
+}

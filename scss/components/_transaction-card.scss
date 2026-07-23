@@ -1,0 +1,32 @@
+@use "../variables" as vars;
+.transaction-card{
+    padding: 20px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    .transaction-card__info{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .transaction-card__amount{
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: gray;
+    }
+    .transaction-card__delete{
+        padding: 8px 14px;
+        border: none;
+        border-radius: vars.$border-radius;
+        background: vars.$expense-color;
+        cursor: pointer;
+        transition: vars.$transition;
+        &:hover{
+            transform: translateY(-3px);
+        }
+    }
+}
